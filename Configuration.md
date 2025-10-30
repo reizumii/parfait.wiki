@@ -6,12 +6,10 @@ Before configuring Parfait, these key points should hopefully answer some of you
 
 - **Preferences resetting**: Make sure to delete the `user.js` file in your profile directory before making your own changes.
 - **Sidebar size**: As Firefox doesn't have a variable for sidebar width, you have to [choose between five sizes](#sidebar), or set your own size in `custom.css`.
-- **Vertical tabs layouts**: Supports most layouts except right sidebar. Reason is due to technical difficulties of implementing it.
 - **Browser background**: Very customizable! From using your accent color, controlling contrast and opacity, and gradients. See the [Background](#background) section.
 - **Animations**: Parfait comes with a sweet (suite) of animations. If you don't like them, you can toggle `parfait.animations.enabled` to `false`.
-- **Firefox Themes**: Yes, third-party themes and theme extensions like [Adaptive Tab Bar Colour](https://addons.mozilla.org/firefox/addon/adaptive-tab-bar-colour/) are supported. Do note that using any of these will override your background preferences.
 - **Firefox preferences**: Yes, Parfait supports core preferences like browser density (e.g., compact and touch), and other stuff to an extent.
-- **Linux Window Blur**: Yes, Parfait also offers support for window blurring like [Blur My Shell](https://extensions.gnome.org/extension/3193/blur-my-shell/) for GNOME or [Better Blur](https://github.com/taj-ny/kwin-effects-forceblur) for KDE. Simply enable `parfait.bg.transparent`, or lower the opacity of your accent color background.
+- **Linux Window Blur**: Yes, Parfait also offers support for window blurring like [Blur My Shell](https://extensions.gnome.org/extension/3193/blur-my-shell/) for GNOME. Simply enable `parfait.bg.transparent`, or lower the opacity of your accent color background.
 
 ## Configuration
 

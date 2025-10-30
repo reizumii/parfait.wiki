@@ -2,6 +2,9 @@ Welcome to the **Parfait Wiki**! A very comprehensive guide to learn more about 
 
 ## Features
 
+> [!NOTE]
+> This section is under construction 🚧
+
 ### Unified sidebar and floating URL bar
 
 Takes up less vertical space, and horizontal space with compact mode.
@@ -16,7 +19,7 @@ You can disable them anytime by disabling `parfait.animations.enabled`.
 
 ### Firefox themes support
 
-Slideshow above uses `parfait.theme.lwt.alt` for better compatibility.
+Some slides uses `parfait.theme.lwt.alt` for better compatibility.
 
 ### Transparency support
 
