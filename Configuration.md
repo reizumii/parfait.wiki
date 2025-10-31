@@ -41,7 +41,7 @@ To disable a feature or revert it to default, simply delete the preference or (b
 > [!NOTE]
 > Ignore this section if you are on macOS.
 
-- `parfait.traffic-lights` - enables macOS-like traffic lights styling for the window buttons and moves it to the left.
+- `parfait.traffic-lights.enabled` - enables macOS-like traffic lights styling for the window buttons and moves it to the left.
 - `parfait.traffic-lights.mono` - uses inactive styling for the traffic lights.
   - On macOS, this only works in floating unified sidebar.
 
@@ -92,5 +92,5 @@ To disable a feature or revert it to default, simply delete the preference or (b
 - `parfait.new-tab.logo` - changes the logo in the New Tab page.
   - Type: **Number**
   - Values:
-    - `0` (hidden), `1` (firefox), `2` (main) , `3` (uwu)
+    - `0` (hidden), `1` (firefox), `2` (parfait) , `3` (parfait-uwu)
 - `parfait.new-tab.bg.pattern` - enables the ability to use tiled patterns as backgrounds. When enabled, you can upload a custom image that is a tiling pattern and it will repeat as a background.
