@@ -3,7 +3,7 @@ Welcome to the **Parfait Wiki**! A very comprehensive guide to learn more about 
 ## Features
 
 > [!NOTE]
-> This section is under construction 🚧
+> Screenshots and demos in progress... 🚧
 
 ### Unified sidebar and floating URL bar
 
@@ -19,7 +19,7 @@ You can disable them anytime by disabling `parfait.animations.enabled`.
 
 ### Firefox themes support
 
-Some slides uses `parfait.theme.lwt.alt` for better compatibility.
+Customize your browser to your heart's content. Supports [Firefox themes](https://addons.mozilla.org/firefox/themes/), [Firefox Color](https://addons.mozilla.org/firefox/addon/firefox-color), and [Adaptive Tab Bar Colour](https://addons.mozilla.org/firefox/addon/adaptive-tab-bar-colour). For better compatibility with image themes, toggle `parfait.theme.lwt.alt`.
 
 ### Transparency support
 
@@ -27,7 +27,7 @@ If you want to go crazy with transparency, there's an option for that.
 
 ### Platform support
 
-With a few tweaks, you can make Parfait integrate natively to your operating system.
+With a few tweaks, you can make Parfait integrate natively to your desktop.
 
 ## Compatibility and issues
 

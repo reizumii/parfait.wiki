@@ -5,7 +5,7 @@
 
 ### Manual installation
 
-1. Download the [latest release of Parfait](https://github.com/reizumii/parfait/releases).
+1. Download the [latest release of Parfait](https://github.com/reizumii/parfait/archive/refs/heads/master.zip).
 2. Type and enter `about:support` in the address bar.
 3. Scroll down to the `Profile Folder` section and click `Open Folder`.
 4. In the Firefox profile folder, create a new folder named `chrome`.
