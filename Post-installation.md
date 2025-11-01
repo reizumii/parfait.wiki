@@ -12,6 +12,7 @@ Recommended stuff that you should do:
   - Using system light mode but want Firefox to be dark? Create `ui.systemUsesDarkTheme` with `1` to **use dark mode without losing transparency**.
 - Parfait comes with more rounded corners by default. If you want it less rounded, change `parfait.theme.roundness.preset` to `2`.
 - For **Linux users**, enable `widget.gtk.rounded-bottom-corners.enabled` in `about:config` to apply rounded corners to the bottom part of the window.
+- Firefox's sidebar expand on hover animation is very slow by default. You can make it expand faster by adjusting `sidebar.animation.expand-on-hover.duration-ms` to a lower value.
 - If you don't mind losing context menu shortcuts using highlighted letters, set `ui.key.menuAccessKey` to `0` to remove lines under letters in the context menu (optional).
 - In the **Customize sidebar** settings, enable the Bookmarks button.
   - Remove all toolbar items and extensions except the Bookmarks button (optional).

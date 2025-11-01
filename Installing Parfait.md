@@ -50,9 +50,8 @@ Note: Not applicable for Flatpak and Snap versions of Firefox.
 
 ```
 cd "~/.mozilla/firefox/YOUR_PROFILE"
-mkdir chrome && cd chrome
-git clone https://github.com/reizumii/parfait.git --depth 1
-mv user.js ..
+git clone https://github.com/reizumii/parfait.git chrome --depth 1
+mv chrome/user.js .
 ```
 
 If you're using **Flatpak** or **Snap** versions of Firefox, replace the `cd` command with:
@@ -63,18 +62,16 @@ If you're using **Flatpak** or **Snap** versions of Firefox, replace the `cd` co
 
 ```
 cd "~/Library/Application Support/Firefox/Profiles/YOUR_PROFILE"
-mkdir chrome && cd chrome
-git clone https://github.com/reizumii/parfait.git --depth 1
-mv user.js ..
+git clone https://github.com/reizumii/parfait.git chrome --depth 1
+mv chrome/user.js .
 ```
 
 #### Windows (cmd)
 
 ```
 cd /D "%AppData%\Mozilla\Firefox\Profiles\YOUR_PROFILE"
-mkdir chrome && cd chrome
-git clone https://github.com/reizumii/parfait.git --depth 1
-move user.js ..
+git clone https://github.com/reizumii/parfait.git chrome --depth 1
+move chrome\user.js .
 ```
 
 The upside is that you get the latest changes easily by executing `git pull` inside the `chrome` folder. Your `custom.css` file is also preserved when doing this.
