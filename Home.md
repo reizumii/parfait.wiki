@@ -1,4 +1,6 @@
-Welcome to the **Parfait Wiki**! A very comprehensive guide to learn more about my personal theme.
+<p align="center"><img width="220" src="https://github.com/reizumii/parfait/blob/master/parfait/assets/logo/logo.png" alt="Parfait logo"></p>
+
+<p align="center">Welcome to the <b>Parfait Wiki</b>! A very comprehensive guide to learn more about my personal theme.</p>
 
 ## Features
 
