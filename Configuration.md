@@ -1,4 +1,4 @@
-A comprehensive list of all Parfait preferences that can be set in `about:config`.
+A comprehensive list of all Parfait preferences that can be changed in `about:config`.
 
 ## Common key points
 
@@ -15,7 +15,7 @@ Before configuring Parfait, these key points should hopefully answer some of you
 
 All preferences listed without an explicit type and value are booleans (`true` or `false`).
 
-To disable a feature or revert it to default, simply delete the preference or (boolean) set it to `false`.
+To disable a feature or revert it to default, simply set it to `false` (boolean) or `0` (number).
 
 ### General
 
@@ -26,9 +26,11 @@ To disable a feature or revert it to default, simply delete the preference or (b
     - `2` - small, recommended for Windows.
 - `parfait.animations.enabled` - disables Parfait-specific animations.
   - Parfait already adapts to the system setting of reducing motion. If you have reduced motion enabled, ignore this setting.
+- `parfait.blur.enabled` - enables background blur for elements like the floating sidebar and address bar.
+  - Note: This preference might impact your browser performance.
 - `parfait.theme.lwt.alt` - enables Firefox themes to support vertical tabs.
   - Note: Only works for select themes. Best for animated themes.
-  - On Linux, this will ignore the window rounded corners or make the entire browser transparent depending on the theme. Only solution is to have the compositor handle the rounded corners instead of the app itself.
+  - On Linux, this will ignore the window rounded corners or make the entire browser transparent depending on the theme selected. Only possible solution is to have the compositor handle the rounded corners instead of the toolkit itself.
 
 ### Window
 
@@ -64,8 +66,6 @@ To disable a feature or revert it to default, simply delete the preference or (b
   - Type: **Number**
   - Values:
     - `1` (220), `2` (240), `3` (260), `4` (280), `5` (300)
-- `parfait.sidebar.acrylic` - enables background blur for the sidebar.
-  - This preference might impact the browser performance.
 
 ### Toolbar
 

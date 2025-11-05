@@ -9,6 +9,8 @@ Welcome to the **Parfait Wiki**! A very comprehensive guide to learn more about 
 
 Takes up less vertical space, and horizontal space with compact mode.
 
+To enable compact mode, click the gear in the sidebar and enable **Hide tabs and sidebar**.
+
 ### Toolbar layouts
 
 Supports most layouts except right sidebar and horizontal toolbar (for now).
