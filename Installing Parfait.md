@@ -42,6 +42,8 @@ Don't forget to apply the `user.js` step beforehand!
 
 If you have [Git](https://git-scm.com) installed, you can install Parfait by cloning the repository. This section also assumes you already know where your Firefox profile is located.
 
+After you finish typing out the commands, launch Firefox and then delete the `user.js` file in your profile directory.
+
 Replace `YOUR_PROFILE` with the name of your profile folder.
 
 #### Linux

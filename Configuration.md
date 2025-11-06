@@ -36,7 +36,6 @@ To disable a feature or revert it to default, simply set it to `false` (boolean)
 
 - `parfait.window.borderless` - removes gaps around the browser content.
   - Note: You will lose the ability to activate the top bar using the separation gap when using the unified sidebar... except in compact mode.
-- `parfait.window.browser-view-shadow` - disable this preference to hide the shadow around the browser content. Works best with `parfait.window.borderless`.
 
 ### Traffic lights
 
