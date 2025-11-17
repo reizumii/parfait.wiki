@@ -70,7 +70,7 @@ mv chrome/user.js .
 
 #### Windows (cmd)
 
-```sh
+```cmd
 cd /D "%AppData%\Mozilla\Firefox\Profiles\YOUR_PROFILE"
 git clone https://github.com/reizumii/parfait.git chrome --depth 1
 move chrome\user.js .
