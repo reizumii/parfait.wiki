@@ -18,9 +18,9 @@ The `custom.css` file is not part of the Parfait repository and will persist thr
 
 Here's a sample `custom.css` file, so you can understand what the variables do.
 
-```
+```css
 :root {
-  --pf-accent-color: #f8a8bc !important /* changes the accent color */
+  --pf-accent-color: #f8a8bc !important; /* changes the accent color */
   --pf-border-radius: 12px !important; /* changes the rounded corners */
   --pf-sidebar-width: 240px !important; /* changes the sidebar width */
 
@@ -40,13 +40,13 @@ I'll be listing down methods that I think you will likely put first in the `cust
 
 To set your own browser background color, use this variable:
 
-```
+```css
 --pf-browser-bgcolor: [color] !important;
 ```
 
 #### Accent color
 
-```
+```css
 --pf-accent-color: #f8a8bc !important;
 ```
 
@@ -54,14 +54,14 @@ To set your own browser background color, use this variable:
 
 Change the `%` values with your own.
 
-```
+```css
 --pf-browser-opacity: 50% !important;
 --pf-browser-contrast: 25% !important;
 ```
 
 #### Gradient background
 
-```
+```css
 --pf-bg-gradient-1: #f8a8bc !important;
 --pf-bg-gradient-2: #a75a6d !important;
 ```
@@ -70,7 +70,7 @@ Change the `%` values with your own.
 
 Change the `px` values with your own.
 
-```
+```css
 --pf-border-radius: 12px !important;
 --pf-border-radius-medium: 8px !important;
 --pf-border-radius-small: 4px !important;
@@ -84,7 +84,7 @@ Change the `px` values with your own.
 
 Change the `px` value with your own.
 
-```
+```css
 --pf-sidebar-width: 250px !important;
 ```
 
@@ -94,7 +94,7 @@ Change the `px` value with your own.
 
 Change the HEX color values with your own.
 
-```
+```css
 --pf-titlebar-min: #febc2e !important;
 --pf-titlebar-max: #28c840 !important;
 --pf-titlebar-close: #ff5f57 !important;

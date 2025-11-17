@@ -21,13 +21,13 @@
 
 If you are using a set of `@import` and want to preserve your custom CSS, follow the [manual installation guide](#manual-installation) up to step 4. Instead of proceeding with the remaining steps, copy the `parfait` folder into your `chrome` folder. Then, in your `userChrome.css` file, add the following line:
 
-```
+```css
 @import "parfait/parfait.css";
 ```
 
 And in `userContent.css`, add the following line:
 
-```
+```css
 @import "parfait/pages.css";
 ```
 
@@ -50,7 +50,7 @@ Replace `YOUR_PROFILE` with the name of your profile folder.
 
 Note: Not applicable for Flatpak and Snap versions of Firefox.
 
-```
+```sh
 cd "~/.mozilla/firefox/YOUR_PROFILE"
 git clone https://github.com/reizumii/parfait.git chrome --depth 1
 mv chrome/user.js .
@@ -62,7 +62,7 @@ If you're using **Flatpak** or **Snap** versions of Firefox, replace the `cd` co
 
 #### macOS
 
-```
+```sh
 cd "~/Library/Application Support/Firefox/Profiles/YOUR_PROFILE"
 git clone https://github.com/reizumii/parfait.git chrome --depth 1
 mv chrome/user.js .
@@ -70,7 +70,7 @@ mv chrome/user.js .
 
 #### Windows (cmd)
 
-```
+```sh
 cd /D "%AppData%\Mozilla\Firefox\Profiles\YOUR_PROFILE"
 git clone https://github.com/reizumii/parfait.git chrome --depth 1
 move chrome\user.js .

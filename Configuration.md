@@ -13,9 +13,9 @@ Before configuring Parfait, these key points should hopefully answer some of you
 
 ## Configuration
 
-All preferences listed without an explicit type and value are booleans (`true` or `false`).
+All preferences listed without an explicit type and value are booleans (`true` or `false`). To disable a feature or revert it to default, simply set it to `false` (boolean) or `0` (number).
 
-To disable a feature or revert it to default, simply set it to `false` (boolean) or `0` (number).
+All the available Parfait preferences always start with `parfait`.
 
 ### General
 
