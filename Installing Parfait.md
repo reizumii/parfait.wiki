@@ -48,8 +48,6 @@ Replace `YOUR_PROFILE` with the name of your profile folder.
 
 #### Linux
 
-Note: Not applicable for Flatpak and Snap versions of Firefox.
-
 ```sh
 cd "~/.mozilla/firefox/YOUR_PROFILE"
 git clone https://github.com/reizumii/parfait.git chrome --depth 1
