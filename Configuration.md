@@ -5,11 +5,10 @@ A comprehensive list of all Parfait preferences that can be changed in `about:co
 Before configuring Parfait, these key points should hopefully answer some of your concerns.
 
 - **Preferences resetting**: Make sure to delete the `user.js` file in your profile directory before making your own changes.
-- **Sidebar size**: As Firefox doesn't have a variable for sidebar width, you have to [choose between five sizes](#sidebar), or set your own size in `custom.css`.
+- **Sidebar size**: As Firefox doesn't have a variable for sidebar width, you have to [choose between five sizes](#sidebar), or [set your own size](Custom-configuration#Sidebar-width) in `custom.css`.
 - **Browser background**: Very customizable! From using your accent color, controlling contrast and opacity, and gradients. See the [Background](#background) section.
 - **Animations**: Parfait comes with a sweet (suite) of animations. If you don't like them, you can toggle `parfait.animations.enabled` to `false`.
 - **Firefox preferences**: Yes, Parfait supports core preferences like browser density (e.g., compact and touch), and other stuff to an extent.
-- **Linux Window Blur**: Yes, Parfait also offers support for window blurring like [Blur My Shell](https://extensions.gnome.org/extension/3193/blur-my-shell/) for GNOME. Simply enable `parfait.bg.transparent`, or lower the opacity of your accent color background.
 
 ## Configuration
 
