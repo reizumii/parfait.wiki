@@ -8,10 +8,10 @@
 1. Download the [latest release of Parfait](https://github.com/reizumii/parfait/archive/refs/heads/master.zip).
 2. Type and enter `about:support` in the address bar.
 3. Scroll down to the `Profile Folder` section and click `Open Folder`.
-4. In the Firefox profile folder, create a new folder named `chrome`.
+4. In your Firefox profile folder, create a new folder named `chrome`.
 5. Extract the downloaded ZIP file and navigate its contents.
-6. Move the extracted contents to the newly created `chrome` folder.
-7. Move out the `user.js` file to the profile folder.
+6. Move the extracted contents to your newly created `chrome` folder.
+7. Move out the `user.js` file to your profile folder.
 8. Restart Firefox to apply the changes.
 
 > [!IMPORTANT]
@@ -19,21 +19,19 @@
 
 ### Install as a module
 
-If you are using a set of `@import` and want to preserve your custom CSS, follow the [manual installation guide](#manual-installation) up to step 4. Instead of proceeding with the remaining steps, copy the `parfait` folder into your `chrome` folder. Then, in your `userChrome.css` file, add the following line:
+If you are using a set of `@import` and want to preserve your custom CSS, follow the [manual installation guide](#manual-installation) up to step 4. And then, copy the `parfait` folder into your `chrome` folder, and in your `userChrome.css` file, add the following line:
 
 ```css
 @import "parfait/parfait.css";
 ```
 
-And in `userContent.css`, add the following line:
+And in your `userContent.css`, add the following line:
 
 ```css
 @import "parfait/pages.css";
 ```
 
 This method should preserve some of your CSS modifications while applying the theme.
-
-Don't forget to apply the `user.js` step beforehand!
 
 > [!TIP]
 > If you want your custom modifications to be prioritized, simply put the `@import` line for Parfait at the top and your modifications at the bottom.
@@ -42,9 +40,9 @@ Don't forget to apply the `user.js` step beforehand!
 
 If you have [Git](https://git-scm.com) installed, you can install Parfait by cloning the repository. This section also assumes you already know where your Firefox profile is located.
 
-After you finish typing out the commands, launch Firefox and then delete the `user.js` file in your profile directory.
-
 Replace `YOUR_PROFILE` with the name of your profile folder.
+
+After you finish typing out the commands, launch Firefox and then delete the `user.js` file in your profile directory.
 
 #### Linux
 
@@ -75,3 +73,14 @@ move chrome\user.js .
 ```
 
 The upside is that you get the latest changes easily by executing `git pull` inside the `chrome` folder. Your `custom.css` file is also preserved when doing this.
+
+## Required Firefox preferences
+
+Parfait already provides the `user.js` file that enables the necessary preferences and includes its own custom preferences for the theme to work.
+
+But in any case, the following preferences must be enabled in `about:config`.
+
+- `toolkit.legacyUserProfileCustomizations.stylesheets`
+- `svg.context-properties.content.enabled`
+
+If these two preferences were to be remain disabled, the theme will not work.
