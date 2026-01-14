@@ -36,10 +36,10 @@ With a few tweaks, you can make Parfait integrate natively to your desktop.
 ## Compatibility and issues
 
 - Parfait only supports vertical tabs for the meantime
-  - Horizontal tabs support is in the plans
+  - Horizontal tabs support will come soon
   - Right sidebar will not be supported
   - Sidebar width is fixed, but you can adjust it using a config
 - Parfait is optimized for light mode, where it looks best
 - This is an opinionated theme, and may not be for everyone
 - Tested on Windows, with occasional Linux and macOS testing
-- Untested on macOS 26
+- Untested on macOS Tahoe
