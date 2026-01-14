@@ -61,6 +61,8 @@ git clone https://github.com/reizumii/parfait.git chrome --depth 1
 Move-Item chrome/user.js .
 ```
 
+After this, restart Firefox and then delete the `user.js` file.
+
 The upside is that you get the latest changes easily by executing `git pull` inside the `chrome` folder. Your `custom.css` file is also preserved when doing this.
 
 ## Required Firefox preferences
