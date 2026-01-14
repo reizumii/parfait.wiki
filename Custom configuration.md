@@ -1,13 +1,14 @@
 Parfait also offers the ability to make your own configuration using the `custom.css` file. Preferences made here will override the built-in variables, and you have to be careful when making these changes.
 
-To properly override a variable, the `!important` keyword is defined at the end to prioritize it over anything else.
+> [!TIP]
+> In rare cases when changing a variable doesn't work, append the `!important` keyword next to the value to change it.
 
 ## Creating custom.css
 
 To get started, we should first create the `custom.css` file.
 
 1. Type and enter `about:support` in the address bar.
-2. Scroll down to the `Profile Folder` section and click `Open Folder`.
+2. Scroll down to the `Profile Folder` row and click `Open Folder`.
 3. Go to the `chrome` folder and then the `parfait` folder.
 4. Create a file named `custom.css`.
 5. Open `custom.css` in any text editor and start editing.
@@ -20,11 +21,12 @@ Here's a sample `custom.css` file, so you can understand what the variables do.
 
 ```css
 :root {
-  --pf-accent-color: #f8a8bc !important; /* changes the accent color */
-  --pf-border-radius: 12px !important; /* changes the rounded corners */
-  --pf-sidebar-width: 240px !important; /* changes the sidebar width */
+  /* changes the accent color, rounded corners, and sidebar width */
+  --pf-accent-color: #f8a8bc;
+  --pf-border-radius-md: 12px;
+  --pf-sidebar-width: 240px;
 
-  /* insert the variables here */
+  /* insert your variables here */
 }
 ```
 
@@ -36,18 +38,19 @@ I'll be listing down methods that I think you will likely put first in the `cust
 
 #### Browser background
 
-> Modifying this will ignore opacity and contrast settings. For a better solution, edit the `--pf-accent-color` variable instead.
+> [!NOTE]
+> Modifying this will ignore opacity and contrast settings. For a better solution, choose your favorite accent color and edit the `--pf-accent-color` variable instead.
 
-To set your own browser background color, use this variable:
+Change the color value with your own:
 
 ```css
---pf-browser-bgcolor: [color] !important;
+--pf-browser-bgcolor: #ffe3ea;
 ```
 
 #### Accent color
 
 ```css
---pf-accent-color: #f8a8bc !important;
+--pf-accent-color: #f8a8bc;
 ```
 
 #### Background opacity and contrast
@@ -55,15 +58,15 @@ To set your own browser background color, use this variable:
 Change the `%` values with your own.
 
 ```css
---pf-browser-opacity: 50% !important;
---pf-browser-contrast: 25% !important;
+--pf-browser-opacity: 50%;
+--pf-browser-contrast: 25%;
 ```
 
 #### Gradient background
 
 ```css
---pf-bg-gradient-1: #f8a8bc !important;
---pf-bg-gradient-2: #a75a6d !important;
+--pf-bg-gradient-1: #f8a8bc;
+--pf-bg-gradient-2: #a75a6d;
 ```
 
 ### Corner radius
@@ -71,10 +74,9 @@ Change the `%` values with your own.
 Change the `px` values with your own.
 
 ```css
---pf-border-radius: 12px !important;
---pf-border-radius-medium: 8px !important;
---pf-border-radius-small: 4px !important;
---pf-browser-radius: 4px !important;
+--pf-border-radius-md: 12px;
+--pf-border-radius-sm: 8px;
+--pf-browser-radius: 6px;
 ```
 
 ### Sidebar width
@@ -85,21 +87,24 @@ Change the `px` values with your own.
 Change the `px` value with your own.
 
 ```css
---pf-sidebar-width: 250px !important;
+--pf-sidebar-width: 250px;
 ```
 
 ### Traffic light colors
 
-> Note: Only works on Windows and Linux.
+> [!NOTE]
+> Only works on Windows and Linux.
 
 Change the HEX color values with your own.
 
 ```css
---pf-titlebar-min: #febc2e !important;
---pf-titlebar-max: #28c840 !important;
---pf-titlebar-close: #ff5f57 !important;
+--pf-tl-min-color: #febc2e;
+--pf-tl-max-color: #28c840;
+--pf-tl-close-color: #ff5f57;
 ```
 
 ## Advanced stuff
 
 The above section only covers a small section of the root variables available in Parfait. For further customization, you can take a look at the `variables.css` file inside the `components` folder for a list of all variables, and apply them in `custom.css`.
+
+You may also add custom CSS or your personal modifications in `custom.css`. But do note that if you plan to file an issue, please test it without any third-party modifications first.
