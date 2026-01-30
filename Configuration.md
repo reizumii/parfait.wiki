@@ -27,13 +27,10 @@ All the available Parfait preferences always start with `parfait`.
   - Parfait already adapts to the system setting of reducing motion. If you have reduced motion enabled, ignore this setting.
 - `parfait.blur.enabled` - enables background blur for elements like the floating sidebar and address bar.
   - Note: This preference might impact your browser performance.
+- `parfait.window.borderless` - removes gaps around the browser content.
 - `parfait.theme.lwt.alt` - enables Firefox themes to support vertical tabs.
   - Note: Only works for select themes. Best for animated themes.
   - On Linux, this will ignore the window rounded corners or make the entire browser transparent depending on the theme selected. Only possible solution is to have the compositor handle the rounded corners instead of the toolkit itself.
-
-### Window
-
-- `parfait.window.borderless` - removes gaps around the browser content.
 
 ### Traffic lights
 
