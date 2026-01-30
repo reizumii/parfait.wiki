@@ -34,7 +34,6 @@ All the available Parfait preferences always start with `parfait`.
 ### Window
 
 - `parfait.window.borderless` - removes gaps around the browser content.
-  - Note: You will lose the ability to activate the top bar using the separation gap when using the unified sidebar... except in compact mode.
 
 ### Traffic lights
 
@@ -72,6 +71,11 @@ All the available Parfait preferences always start with `parfait`.
   - Floating unified sidebar only moves the traffic lights, sidebar, back, forward, and reload buttons. Support for other toolbar items not planned as this feature is already too hacky to implement in the first place.
 - `parfait.toolbar.sidebar-gutter` - adds margin between the sidebar button and back, forward, and refresh buttons.
   - Only works when the sidebar button is first in the order (excluding traffic lights).
+- `parfait.toolbar.force-hl-layout` - forces the arrangement of toolbar items in horizontal layout used on Windows and macOS to Linux.
+  - Moves the menu, overflow, and extension buttons to the rightmost side of the screen.
+  - Only use this if your Firefox doesn't have window buttons or has a set `--pf-wc-gap` width variable in `custom.css`.
+  - This preference is **only for Linux users**.
+  - Ignore this if you have `parfait.traffic-lights.enabled` set to `true`.
 
 ### Address bar
 

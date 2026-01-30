@@ -4,9 +4,6 @@
 
 ## Features
 
-> [!NOTE]
-> Screenshots and demos in progress... 🚧
-
 ### Unified sidebar and floating URL bar
 
 Takes up less vertical space, and horizontal space with compact mode.
@@ -15,31 +12,26 @@ To enable compact mode, click the gear in the sidebar and enable **Hide tabs and
 
 ### Toolbar layouts
 
-Supports most layouts except right sidebar and horizontal toolbar (for now).
+Supports most layouts except right vertical layout.
 
 ### Suite of animations
 
 You can disable them anytime by disabling `parfait.animations.enabled`.
 
-### Firefox themes support
+### Make it yours
 
-Customize your browser to your heart's content. Supports [Firefox themes](https://addons.mozilla.org/firefox/themes/), [Firefox Color](https://addons.mozilla.org/firefox/addon/firefox-color), and [Adaptive Tab Bar Colour](https://addons.mozilla.org/firefox/addon/adaptive-tab-bar-colour). For better compatibility with image themes, toggle `parfait.theme.lwt.alt`.
+Customize Parfait to your heart's content. Supports [Firefox themes](https://addons.mozilla.org/firefox/themes/), [Firefox Color](https://addons.mozilla.org/firefox/addon/firefox-color), and [Adaptive Tab Bar Colour](https://addons.mozilla.org/firefox/addon/adaptive-tab-bar-colour).
 
-### Transparency support
+Or go even further by overriding Parfait's root variables using `custom.css`. See [Custom configuration](Custom-configuration).
 
-If you want to go crazy with transparency, there's an option for that.
+## Notes
 
-### Platform support
-
-With a few tweaks, you can make Parfait integrate natively to your desktop.
-
-## Compatibility and issues
-
-- Parfait only supports vertical tabs for the meantime
-  - Horizontal tabs support will come soon
-  - Right sidebar will not be supported
-  - Sidebar width is fixed, but you can adjust it using a config
-- Parfait is optimized for light mode, where it looks best
-- This is an opinionated theme, and may not be for everyone
+- Parfait is an opinionated theme, and may not be for everyone
+- Sidebar width is fixed, but you can change it using a [preset](Configuration#sidebar) or [your own](Custom-configuration#Sidebar-width)
+- Parfait is mostly tested and probably best on light mode
 - Tested on Windows, with occasional Linux and macOS testing
 - Untested on macOS Tahoe
+
+## Mirrors
+
+Parfait is also available as a mirror repository on [Codeberg](https://codeberg.org/reizumi/parfait).
