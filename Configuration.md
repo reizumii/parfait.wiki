@@ -31,6 +31,7 @@ All the available Parfait preferences always start with `parfait`.
 - `parfait.theme.lwt.alt` - enables Firefox themes to support vertical tabs.
   - Note: Only works for select themes. Best for animated themes.
   - On Linux, this will ignore the window rounded corners or make the entire browser transparent depending on the theme selected. Only possible solution is to have the compositor handle the rounded corners instead of the toolkit itself.
+  - ⚠️ Removed in Firefox 150 as Firefox has theming support for vertical tabs
 
 ### Traffic lights
 
