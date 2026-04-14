@@ -5,15 +5,30 @@
 
 ### Manual installation
 
-1. Download the [latest release of Parfait](https://github.com/reizumii/parfait/archive/refs/heads/master.zip).
-2. Type and enter `about:support` in the address bar.
-3. Scroll down to the `Profile Folder` row and click `Open Folder`.
-4. In your Firefox profile folder, create a new folder named `chrome`.
-5. Extract the downloaded ZIP file and navigate its contents.
-6. Move the extracted contents to your newly created `chrome` folder.
-7. Move out the `user.js` file to your profile folder.
-8. Restart Firefox to apply the changes.
-9. After Firefox has loaded, delete the `user.js` file.
+**[🔽 Click here to download Parfait](https://github.com/reizumii/parfait/archive/refs/heads/master.zip)**
+
+> The provided download link always grabs the latest Parfait commit
+
+<details>
+  <summary><b>Visual version (click to expand)</b></summary>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/ffa0a197-a5cd-4b34-a83b-fa1de53b683c">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/d031ea3a-6087-4692-ae87-749303469f4e">
+    <img alt="Visual walkthrough of Parfait's manual installation method">
+  </picture>
+  <sub>Right-click on the image to open it in a new tab if the text looks too small on your display</sub>
+  <hr>
+</details>
+
+1. Type and enter `about:support` in the address bar.
+2. Scroll down to the `Profile Folder` row and click `Open Folder`.
+3. In your Firefox profile folder, create a new folder named `chrome`.
+4. Extract the downloaded ZIP file and navigate its contents.
+5. Move the extracted contents to your newly created `chrome` folder.
+6. Move out the `user.js` file to your profile folder.
+7. Restart Firefox to apply the changes.
+8. After Firefox has loaded, delete the `user.js` file.
+9. Enjoy Parfait! 🎉
 
 ### Install as a module
 
