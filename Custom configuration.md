@@ -103,6 +103,14 @@ Change the HEX color values with your own.
 --pf-tl-close-color: #ff5f57;
 ```
 
+### Linux CSD
+
+If you use a custom user theme, and the menu, extension, and overflow buttons look misaligned to you. Adjust the `--pf-wc-width` variable accordingly.
+
+```css
+--pf-wc-width: 114px;
+```
+
 ## Advanced stuff
 
 The above section only covers a small section of the root variables available in Parfait. For further customization, you can take a look at the `variables.css` file inside the `components` folder for a list of all variables, and apply them in `custom.css`.
