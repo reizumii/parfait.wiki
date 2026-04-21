@@ -27,6 +27,7 @@ All the available Parfait preferences always start with `parfait`.
   - Parfait already adapts to the system setting of reducing motion. If you have reduced motion enabled, ignore this setting.
 - `parfait.blur.enabled` - enables background blur for elements like the floating sidebar and address bar.
   - Note: This preference might impact your browser performance.
+  - Does not work as of Firefox 150
 - `parfait.window.borderless` - removes gaps around the browser content.
 
 ### Traffic lights
