@@ -7,12 +7,11 @@ Before configuring Parfait, these key points should hopefully answer some of you
 - **Preferences resetting**: Make sure to delete the `user.js` file in your profile directory before making your own changes.
 - **Sidebar size**: As Firefox doesn't have a variable for sidebar width, you have to [choose between five sizes](#sidebar), or [set your own size](Custom-configuration#Sidebar-width) in `custom.css`.
 - **Browser background**: Very customizable! From using your accent color, controlling contrast and opacity, and gradients. See the [Background](#background) section.
-- **Animations**: Parfait comes with a sweet (suite) of animations. If you don't like them, you can toggle `parfait.animations.enabled` to `false`.
 - **Firefox preferences**: Yes, Parfait supports core preferences like browser density (e.g., compact and touch), and other stuff to an extent.
 
 ## Configuration
 
-All preferences listed without an explicit type and value are booleans (`true` or `false`). To disable a feature or revert it to default, simply set it to `false` (boolean) or `0` (number).
+All preferences listed without an explicit type and value are booleans (`true` or `false`).
 
 All the available Parfait preferences always start with `parfait`.
 
@@ -21,24 +20,18 @@ All the available Parfait preferences always start with `parfait`.
 - `parfait.theme.roundness.preset` - changes the rounded corners in the browser interface.
   - Type: **Number**
   - Values:
-    - `1` - medium, recommended for macOS.
+    - `0` - automatic (based on operating system)
+    - `1` - medium, recommended for macOS and Linux (GNOME).
     - `2` - small, recommended for Windows.
 - `parfait.animations.enabled` - disables Parfait-specific animations.
   - Parfait already adapts to the system setting of reducing motion. If you have reduced motion enabled, ignore this setting.
 - `parfait.blur.enabled` - enables background blur for elements like the floating sidebar and address bar.
   - Note: This preference might impact your browser performance.
 - `parfait.window.borderless` - removes gaps around the browser content.
-- `parfait.theme.lwt.alt` - enables Firefox themes to support vertical tabs.
-  - Note: Only works for select themes. Best for animated themes.
-  - On Linux, this will ignore the window rounded corners or make the entire browser transparent depending on the theme selected. Only possible solution is to have the compositor handle the rounded corners instead of the toolkit itself.
-  - ⚠️ Removed in Firefox 150 as Firefox has theming support for vertical tabs
 
 ### Traffic lights
 
-> [!NOTE]
-> Ignore this section if you are on macOS.
-
-- `parfait.traffic-lights.enabled` - enables macOS-like traffic lights styling for the window buttons and moves it to the left.
+- `parfait.traffic-lights.enabled` - enables macOS-like traffic lights styling for the window buttons and moves it to the left (Windows and Linux only).
 - `parfait.traffic-lights.mono` - uses inactive styling for the traffic lights.
   - On macOS, this only works in floating unified sidebar.
 
