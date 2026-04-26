@@ -26,8 +26,8 @@ All the available Parfait preferences always start with `parfait`.
 - `parfait.animations.enabled` - disables Parfait-specific animations.
   - Parfait already adapts to the system setting of reducing motion. If you have reduced motion enabled, ignore this setting.
 - `parfait.blur.enabled` - enables background blur for elements like the floating sidebar and address bar.
-  - Note: This preference might impact your browser performance.
-  - Does not work as of Firefox 150
+  - Note: This preference might impact your browser performance, and can cause site rendering issues.
+  - In addition, some sites might bleed on the rounded edges of the browser container.
 - `parfait.window.borderless` - removes gaps around the browser content.
 
 ### Traffic lights
