@@ -10,7 +10,7 @@ Gives you more vertical space, and horizontal space with compact mode.
 
 To enable compact mode, click the gear in the sidebar and enable **Hide tabs and sidebar**.
 
-### One-bar horizontal layout
+### One-line horizontal layout
 
 Your navigation buttons and tabs in one seamless bar, for more vertical space.
 
@@ -35,7 +35,6 @@ Or go even further by overriding Parfait's root variables using `custom.css`. Se
   - Note: It can be freely resized if unified sidebar layout is disabled
 - Parfait is mostly tested and probably best on light mode
 - Tested on Windows, with occasional Linux and macOS testing
-- Untested on macOS Tahoe
 
 ## Mirrors
 
