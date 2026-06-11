@@ -12,7 +12,13 @@ Welcome to the **Parfait Wiki**! A very comprehensive guide to learn more about 
 
 All toolbar items and tabs in one sidebar, giving you more vertical space.
 
-![Mockup of the unified sidebar layout](img/layout-unified-sidebar.webp)
+<p>
+	<picture>
+		<source media="(prefers-color-scheme: light)" srcset="wiki/img/layout-unified-sidebar.webp">
+		<source media="(prefers-color-scheme: dark)" srcset="wiki/img/layout-unified-sidebar-dark.webp">
+		<img alt="Mockup of the unified sidebar layout">
+	</picture>
+</p>
 
 > Unified sidebar layout is optional and [can be disabled anytime](Configuration#toolbar).
 
@@ -20,13 +26,25 @@ All toolbar items and tabs in one sidebar, giving you more vertical space.
 
 Your navigation buttons and tabs in one seamless bar, for more vertical space.
 
-![Mockup of the oneline layout](img/layout-oneline.webp)
+<p>
+	<picture>
+		<source media="(prefers-color-scheme: light)" srcset="wiki/img/layout-oneline.webp">
+		<source media="(prefers-color-scheme: dark)" srcset="wiki/img/layout-oneline-dark.webp">
+		<img alt="Mockup of the oneline layout">
+	</picture>
+</p>
 
 ### Robust layout support
 
 Supports most layout options except right vertical layout.
 
-![Mockup of supported toolbar layouts](img/layout-toolbars.webp)
+<p>
+	<picture>
+		<source media="(prefers-color-scheme: light)" srcset="wiki/img/layout-toolbars.webp">
+		<source media="(prefers-color-scheme: dark)" srcset="wiki/img/layout-toolbars-dark.webp">
+		<img alt="Mockup of supported toolbar layouts">
+	</picture>
+</p>
 
 > Layouts in the third column is only possible by [disabling the unified sidebar preference](Configuration#toolbar).
 
