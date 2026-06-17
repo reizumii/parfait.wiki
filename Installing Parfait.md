@@ -12,8 +12,8 @@
 <details>
   <summary><b>Visual version (click to expand)</b></summary>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/ffa0a197-a5cd-4b34-a83b-fa1de53b683c">
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/d031ea3a-6087-4692-ae87-749303469f4e">
+    <source media="(prefers-color-scheme: light)" srcset="./img/manual-install.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="./img/manual-install-dark.webp">
     <img alt="Visual walkthrough of Parfait's manual installation method">
   </picture>
   <sub>Right-click on the image to open it in a new tab if the text looks too small on your display</sub>
@@ -29,6 +29,9 @@
 7. Restart Firefox to apply the changes.
 8. After Firefox has loaded, delete the `user.js` file.
 9. Enjoy Parfait! 🎉
+
+> [!IMPORTANT]
+> For theme updates, simply follow the same steps except for the `user.js` part to prevent overwriting your Parfait configuration.
 
 ### Install as a module
 
