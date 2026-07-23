@@ -62,3 +62,9 @@ Go even further by overriding Parfait's root variables with `custom.css` to cust
 ## Mirrors
 
 Parfait is also available as a mirror repository on [Codeberg](https://codeberg.org/reizumi/parfait).
+
+## Support
+
+The best way to support me is by simply using this theme and starring the repository :)
+
+You can also [support me](https://github.com/sponsors/reizumii) financially, but only if you truly appreciate my work <3
