@@ -46,6 +46,8 @@ Supports most layout options except right vertical layout.
 	</picture>
 </p>
 
+> To get the floating sidebar, enable the option `Hide tabs and sidebar` in Firefox sidebar settings.
+
 > Layouts in the third column is only possible by [disabling the unified sidebar preference](Configuration#toolbar).
 
 ### Make it yours
