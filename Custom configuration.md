@@ -24,7 +24,7 @@ Here's a sample `custom.css` file, so you can understand what the variables do.
   /* changes the accent color, rounded corners, and sidebar width */
   --pf-accent-color: #f8a8bc;
   --pf-border-radius-md: 12px;
-  --pf-sidebar-width: 240px;
+  --pf-unified-sidebar-width: 240px;
 
   /* insert your variables here */
 }
@@ -44,7 +44,7 @@ I'll be listing down methods that I think you will likely put first in the `cust
 Change the color value with your own:
 
 ```css
---pf-browser-bgcolor: #ffe3ea;
+--pf-browser-background-color: #ffe3ea;
 ```
 
 #### Accent color
@@ -65,8 +65,8 @@ Change the `%` values with your own.
 #### Gradient background
 
 ```css
---pf-bg-gradient-1: #f8a8bc;
---pf-bg-gradient-2: #a75a6d;
+--pf-gradient-background-color-1: #f8a8bc;
+--pf-gradient-background-color-2: #a75a6d;
 ```
 
 ### Corner radius
@@ -76,19 +76,32 @@ Change the `px` values with your own.
 ```css
 --pf-border-radius-md: 12px;
 --pf-border-radius-sm: 8px;
---pf-browser-radius: 6px;
+--pf-browser-border-radius: 6px;
 ```
 
-### Sidebar width
+### Unified sidebar width
 
 > [!WARNING]
-> Minimum sidebar width should be at least `210px` if you have traffic lights option enabled or on macOS. Any value below this will displace toolbar items or visually break the sidebar.
+> Minimum unified sidebar width should be at least `210px` if you have traffic lights option enabled or on macOS. Any value below this will displace toolbar items or visually break the sidebar.
 
 Change the `px` value with your own.
 
 ```css
---pf-sidebar-width: 250px;
+--pf-unified-sidebar-width: 250px;
 ```
+
+### Floating sidebar trigger area
+
+If you find the trigger area for the floating sidebar too narrow, adjust the `--pf-fl-trigger-width` variable.
+
+```css
+--pf-fl-trigger-width: 12px;
+```
+
+Note that increasing the trigger area might partially block website elements, so be careful with this one.
+
+> [!NOTE]
+> Showing the floating sidebar past the window border is impossible due to CSS limitations.
 
 ### Traffic light colors
 
@@ -98,17 +111,9 @@ Change the `px` value with your own.
 Change the HEX color values with your own.
 
 ```css
---pf-tl-min-color: #febc2e;
---pf-tl-max-color: #28c840;
---pf-tl-close-color: #ff5f57;
-```
-
-### Linux CSD
-
-If you use a custom user theme, and the menu, extension, and overflow buttons look misaligned to you. Adjust the `--pf-wc-width` variable accordingly.
-
-```css
---pf-wc-width: 114px;
+--pf-tl-button-min-background-color: #febc2e;
+--pf-tl-button-max-background-color: #28c840;
+--pf-tl-button-close-background-color: #ff5f57;
 ```
 
 ## Advanced stuff
