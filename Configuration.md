@@ -17,8 +17,6 @@ All the available Parfait preferences always start with `parfait`.
 
 ### General
 
-- `parfait.animations.enabled` - disables Parfait-specific animations.
-  - Parfait already adapts to the system setting of reducing motion. If you have reduced motion enabled, ignore this setting.
 - `parfait.theme.roundness.preset` - changes the rounded corners in the browser interface.
   - Type: **Number**
   - Values:
