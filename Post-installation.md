@@ -23,11 +23,8 @@ Some stuff that you can do to get the most of Parfait:
 
 For a better look and feel of the floating URL bar, toggle these Firefox preferences in `about:config`:
 
-- `browser.urlbar.trimHttps` → `true`
-  - Don't worry, sites without HTTPS will have a red warning icon displayed.
-- `browser.urlbar.maxRichResults` → `5`
 - `browser.urlbar.suggest.recentsearches` → `false`
 - `browser.urlbar.suggest.trending` → `false`
 - `browser.urlbar.suggest.quickactions` → `false`
 
-For a more compact results list, you can toggle `parfait.urlbar.results.compact` to `true`.
+If you want less search results with bigger spacing, set `browser.urlbar.maxRichResults` to `5`.
