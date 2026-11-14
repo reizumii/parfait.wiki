@@ -57,12 +57,6 @@ All the available Parfait preferences always start with `parfait`.
   - Values:
     - `1` (220), `2` (240), `3` (260), `4` (280), `5` (300)
 
-### Toolbar
-
-- `parfait.toolbar.sidebar-gutter` - adds margin between the sidebar button and back, forward, and refresh buttons.
-  - Only works when the sidebar button is first in the order (excluding traffic lights).
-  - Requires `parfait.layout.unified-sidebar` to be enabled.
-
 ### Address bar
 
 - `parfait.urlbar.center-url` - puts the URL in the center.
@@ -76,7 +70,11 @@ All the available Parfait preferences always start with `parfait`.
 > Note: Only works on the Firefox New Tab page.
 
 - `parfait.new-tab.logo.preset` - changes the logo in the New Tab page.
-  - Type: **Number**
+  - Type: **String**
   - Values:
-    - `0` (hidden), `1` (firefox), `2` (parfait) , `3` (parfait-uwu), `4` (parfait-mono)
+    - `firefox` - default Firefox logo
+    - `parfait` - Parfait main logo
+    - `parfait-mono` - Parfait logo in the style of Firefox's old wordmark
+    - `parfait-uwu` - Parfait logo but cute
+    - `firefox-logo-mono` - Only the fox logo but black and white
 - `parfait.new-tab.background.pattern` - enables the ability to use tiled patterns as backgrounds. When enabled, you can upload a custom image that is a tiling pattern and it will repeat as a background.

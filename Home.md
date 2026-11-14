@@ -20,7 +20,7 @@ All toolbar items and tabs in one sidebar, giving you more vertical space.
 	</picture>
 </p>
 
-> Unified sidebar layout is optional and [can be disabled anytime](Configuration#toolbar).
+> Unified sidebar layout is optional and [can be disabled anytime](Configuration#layout).
 
 ### One-line horizontal layout
 
@@ -48,7 +48,7 @@ Supports most layout options except right vertical layout.
 
 > To get the floating sidebar, enable the option `Hide tabs and sidebar` in Firefox sidebar settings.
 
-> Layouts in the third column is only possible by [disabling the unified sidebar preference](Configuration#toolbar).
+> Layouts in the third column is only possible by [disabling the unified sidebar preference](Configuration#layout).
 
 ### Make it yours
 
@@ -64,9 +64,3 @@ Go even further by overriding Parfait's root variables with `custom.css` to cust
 ## Mirrors
 
 Parfait is also available as a mirror repository on [Codeberg](https://codeberg.org/reizumi/parfait).
-
-## Support
-
-The best way to support me is by simply using this theme and starring the repository :)
-
-You can also [support me](https://github.com/sponsors/reizumii) financially, but only if you truly appreciate my work <3
