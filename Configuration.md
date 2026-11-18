@@ -69,7 +69,7 @@ All the available Parfait preferences always start with `parfait`.
 
 > Note: Only works on the Firefox New Tab page.
 
-- `parfait.new-tab.logo.preset` - changes the logo in the New Tab page.
+- `parfait.new-tab.logo` - changes the logo in the New Tab page.
   - Type: **String**
   - Values:
     - `firefox` - default Firefox logo
