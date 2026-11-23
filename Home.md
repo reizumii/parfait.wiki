@@ -20,6 +20,8 @@ All toolbar items and tabs in one sidebar, giving you more vertical space.
 	</picture>
 </p>
 
+> In additon, the bookmarks toolbar becomes a floating, auto-hiding toolbar that appears when hovering near the bottom edge of the browser window.
+
 > Unified sidebar layout is optional and [can be disabled anytime](Configuration#layout).
 
 ### One-line horizontal layout

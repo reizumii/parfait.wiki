@@ -14,7 +14,6 @@ Some stuff that you can do to get the most of Parfait:
 - **Windows**: Enable `widget.windows.uwp-system-colors.highlight-accent` in `about:config` to apply your system accent color to text selection highlight.
 - **Windows 11**: Enable `widget.windows.pip-decorations.enabled` in `about:config` to make the Picture-in-Picture window rounded.
 - If you don't mind losing context menu shortcuts using highlighted letters, set `ui.key.menuAccessKey` to `0` in `about:config` to remove lines under letters in the context menu (optional).
-- Ensure that the sidebar button is first in the order (excluding traffic lights) to add a gap between the navigation buttons, and for a seamless auto-hide.
 - Refer to [Configuration](Configuration) for a list of all available Parfait preferences for further customization.
 
 ### Floating URL bar adjustments
@@ -26,3 +25,13 @@ For a better look and feel of the floating URL bar, toggle these Firefox prefere
 - `browser.urlbar.suggest.quickactions` → `false`
 
 If you want less search results with bigger spacing, set `browser.urlbar.maxRichResults` to `5`.
+
+### Unified sidebar adjustments
+
+This layout is best experienced with the following adjustments:
+
+- The navigation bar can be improved under the following conditions:
+  - The first toolbar buttons are arranged in this order: sidebar, back, forward, and reload (Firefox defaults).
+  - Placing the sidebar button first creates a clean gap between the navigation buttons.
+  - Toolbar items obscured by the browser content also fade out, creating a seamless animation.
+- For the floating bookmarks toolbar, set its visibility option to **Always Show**.
