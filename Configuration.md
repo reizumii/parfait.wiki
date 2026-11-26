@@ -24,8 +24,7 @@ All the available Parfait preferences always start with `parfait`.
     - `1` - medium, recommended for macOS and Linux (GNOME).
     - `2` - small, recommended for Windows.
 - `parfait.theme.blur.enabled` - enables background blur for elements like the floating sidebar and address bar.
-  - Note: This preference might impact your browser performance, and can cause site rendering issues.
-  - In addition, some sites might bleed on the rounded edges of the browser container.
+  - Note: This preference might impact your browser performance.
 - `parfait.theme.borderless` - removes gaps around the browser content.
 
 ### Traffic lights
