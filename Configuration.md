@@ -46,6 +46,12 @@ All the available Parfait preferences always start with `parfait`.
 - `parfait.background.transparent` - makes the browser window transparent. Useful for applying window effects like background blur on Linux.
   - You can also do the same thing with accent color by lowering the opacity value.
 
+### Toolbar
+
+- `parfait.toolbar.sidebar-avatar` - turns the Customize Sidebar icon button into your Firefox Account avatar.
+  - Requires a Firefox account signed in to your profile for it to work.
+  - This is a visual change, clicking it still opens the Customize Sidebar panel.
+
 ### Layout
 
 - `parfait.layout.unified-sidebar` - enables the unified sidebar layout.
@@ -59,10 +65,6 @@ All the available Parfait preferences always start with `parfait`.
 ### Address bar
 
 - `parfait.urlbar.center-url` - puts the URL in the center.
-
-### Tabs
-
-- `parfait.tabs.groups.fx-colors-on-folders` - uses the tab group colors for the groups.
 
 ### New tab
 
